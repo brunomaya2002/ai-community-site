@@ -24,6 +24,16 @@ export const BonusSection = (): JSX.Element => {
       description:
         "Give students an idea of how they can expect to grow throughout your course. Include specificity and precise results so students can benchmark exactly what they'll learn.",
     },
+    {
+      title: "CV & LinkedIn Positioning: Signal AI PM fit to recruiters",
+      description:
+        "Rework your CV, portfolio, and LinkedIn with detailed feedback so your experience clearly signals AI PM fit to recruiters and hiring managers, even with limited AI experience.",
+    },
+    {
+      title: "Mock Interviews & Feedback: Practice the full AI PM interview loop",
+      description:
+        "Run live mock interviews across product sense, execution, and AI strategy rounds, then get actionable feedback to sharpen your narrative and close gaps before the real thing.",
+    },
   ];
 
   return (
